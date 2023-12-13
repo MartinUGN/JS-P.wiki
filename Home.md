@@ -1,7 +1,9 @@
 Welcome to the JS-P wiki!
 
 
-1. 
+1. [Titulo 1](https://github.com/MartinUGN/JS-P/wiki#titulo-1)
+2. [Titulo 2](https://github.com/MartinUGN/JS-P/wiki#titulo-2)
+3. [Titulo 3](https://github.com/MartinUGN/JS-P/wiki#titulo-3)
 
 
 Holaaaa esta es un apruebaaaa
